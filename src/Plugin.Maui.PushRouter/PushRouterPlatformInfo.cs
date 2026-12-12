@@ -14,7 +14,7 @@ public sealed class PushRouterPlatformInfo
 
 	/// <summary>
 	/// Gets a value indicating whether routing is available on this target.
-	/// Always <c>true</c> for Android, iOS, and the shared <c>net10.0</c> surface.
+	/// Always <c>true</c> for Android, iOS, and the shared <c>net11.0</c> surface.
 	/// </summary>
 	public bool IsSupported { get; }
 
